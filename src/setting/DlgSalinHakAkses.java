@@ -347,7 +347,7 @@ public class DlgSalinHakAkses extends JDialog {
         "satu_sehat_mapping_kptl_tindakan_operasi,satu_sehat_mapping_kptl_tarif_kamar,checklist_kriteria_keluar_isolasi,"+
         "satu_sehat_tanda_tangan_elektronik,satu_sehat_kirim_composition,ringkasan_hutang_vendor_inventaris,"+
         "ringkasan_beban_hutang_lain,set_resep_per_cara_bayar,skrining_tolac,admisi_skoring_tolac,monitoring_tolac,"+
-        "hasil_persalinan_tolac,laporan_reaksi_transfusi,penilaian_grace_scor"
+        "hasil_persalinan_tolac,laporan_reaksi_transfusi,penilaian_grace_scor,set_batas_resep"
         ).split(",");
 
     static final String SAMA = "Sama";
