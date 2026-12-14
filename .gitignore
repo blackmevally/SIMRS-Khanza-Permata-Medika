@@ -26,6 +26,8 @@
 # Local database dumps and patient data
 *.sql
 !upgrade_soap_verifikasi_dpjp.sql
+!upgrade_perencanaan_penilaian_medis_igd.sql
+!upgrade_peringatan_batas_resep.sql
 *.sql.gz
 *.dump
 *.bak
